@@ -1,0 +1,12 @@
+FROM registry.fedoraproject.org/fedora-toolbox:43
+
+# Install packages
+RUN dnf -y install \
+  kitty-terminfo \
+  vim \
+  nvim \
+  zsh \
+  zsh-autosuggestions \
+  zsh-syntax-highlighting \
+  timg \
+  nodejs

@@ -12,6 +12,9 @@ hl.window_rule({
     name = "spotify-ws-special",
     match = { class = "^(Spotify)$" },
     workspace = "special:magic",
+    size = { 1600, 900 },
+    float = true,
+    center = true,
 })
 
 hl.window_rule({

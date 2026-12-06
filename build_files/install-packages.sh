@@ -33,6 +33,11 @@ dnf5 install -y \
   timg \
   nerd-fonts \
   adobe-source-code-pro-fonts \
+  fontconfig \
+  google-noto-sans-fonts \
+  google-noto-color-emoji-fonts \
+  dejavu-sans-fonts \
+  liberation-fonts \
   breeze-cursor-theme \
   breeze-icon-theme \
   zsh \
@@ -40,7 +45,6 @@ dnf5 install -y \
   zsh-syntax-highlighting \
   wl-clipboard \
   flatpak \
-  google-noto-color-emoji-fonts \
   lsusb \
   kernel-modules-extra \
   dms \

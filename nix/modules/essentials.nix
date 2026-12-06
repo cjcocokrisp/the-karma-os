@@ -6,6 +6,7 @@
     bitwarden-desktop
     mediawriter
     fastfetch
+    kdePackages.gwenview
   ];
 
   services.flatpak.remotes = [

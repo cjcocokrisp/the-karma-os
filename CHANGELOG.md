@@ -12,26 +12,47 @@ program or something into the image that is not super
 major.
 - Z: Fixes, will be bumped when a fix needs to happen
 
+### v2.1.0 - Some Dev Containers & Improvements
+
+Date: December 6th, 2026
+
+Dev containers for Python and Node along with various improvements that stem from some
+font issues.
+
+#### Contents
+- New Dev Containers for Toolbox
+  - Python
+  - NodeJS
+- Fixed window rule so spotify now shows up smaller in the special workspace
+- Add gwenviewer for image viewing to the essentials nix module
+- New packages to the gaming nix module
+  - Wine
+  - MangoHud
+  - Java 25 runtime for Minecraft
+  - Moved Prism Launcher to be installed via flatpak
+- Installed some more fonts to fix some apps appearing with squares for a font due
+to missing a font 
+
 ### v2.0.1 - The Discord Paradox
 
-Date November 27, 2026
+Date: November 27th, 2026
 
 Vesktop was having issues with my mic so I moved to flatpak installed Discord.
 Eventually I might move back to baking that into the image because flatpak and
 vesktop both could not find local games.
 
-### Contents
+#### Contents
 - Switch Discord to the flatpak installation
 
 ### v2.0.0 - Soleil
 
-Date November 24th, 2026 
+Date: November 24th, 2026 
 
 This is the first major release since the original version. A lot has changed here
 and based on weird things of run into in my usage. A blog post will be up on my
 blog (https://blog.cjcocokrisp.dev) soon talking about why I made the changes.
 
-### Contents
+#### Contents
 - Instead of using my own waybar, rofi, mako, eww, etc. Dux Modular Shell is now
 the default
 - User applications are now managed with Nix through home-manager (brew is still here)
