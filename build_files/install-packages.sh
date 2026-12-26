@@ -2,6 +2,9 @@
 
 set -ouex pipefail
 
+# Add tailscale repo
+dnf config-manager addrepo --from-repofile=https://pkgs.tailscale.com/stable/fedora/tailscale.repo
+
 # Install packages for the system
 # Enable copr repos
 dnf copr enable -y lionheartp/Hyprland
@@ -49,6 +52,7 @@ dnf5 install -y \
   kernel-modules-extra \
   dms \
   upower \
+  tailscale \
   qt6ct \
   nix \
   nix-daemon \

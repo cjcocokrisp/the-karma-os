@@ -5,7 +5,6 @@
     kubectl
     k9s
     argocd
-    tailscale
     talosctl
   ];
 }

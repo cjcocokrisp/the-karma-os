@@ -12,6 +12,18 @@ program or something into the image that is not super
 major.
 - Z: Fixes, will be bumped when a fix needs to happen
 
+### v2.1.1 - Some Small Package Changes
+
+Date: December 26th, 2026
+
+A couple of small font issues being fixed by moving codium to a flatpak along
+with baking tailscale into the base image for easier use.
+
+#### Contents
+- Codium is now installed through a flatpak to fix the font issue
+- Tailscale is now baked into the base image for easier use
+
+
 ### v2.1.0 - Some Dev Containers & Improvements
 
 Date: December 6th, 2026
